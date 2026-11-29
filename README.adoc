@@ -102,6 +102,7 @@ Remove the old `ui-bundle.zip`, `supplemental-ui` merge or `dark-mode` ui-module
 *Staying on 1.x?* Version 1.5.0 of this repository is an Antora extension (`lib/index.js`). It logs one warning per build that links the migration guide, then registers the same chassis packages that 2.x does. `localStorage` keys (`antora-theme-mode`), `html.dark-theme` and `data-theme` are unchanged. Not carried over: `themed-svg-element.js` and the VCS header partial.
 ====
 
+image::docs/modules/ROOT/images/dark-mode-dark.png[Antora Dark Mode theme demo in dark mode,width=800]
 
 == About The Project
 

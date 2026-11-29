@@ -1,0 +1,13 @@
+= Screenshots
+:description: Real screenshots of the live Antora Dark Mode demo.
+
+Live demo: https://antora-supplemental.github.io/antora-dark-mode/[Antora Dark Mode demo].
+Use the sun/moon toggle in the navbar to switch schemes.
+
+== Dark mode
+
+image::dark-mode-dark.png[Theme Demo page in dark mode,width=800]
+
+== Light mode
+
+image::dark-mode-light.png[Theme Demo page in light mode,width=800]
