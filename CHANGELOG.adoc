@@ -1,5 +1,7 @@
 = Changelog
 
+See also: https://docs.antora-supplemental.org/home/changelog/[Antora Supplemental Combined Changelog^].
+
 All notable changes to this project will be documented in this file.
 Each release has a short summary below; link:changelog-details/[per-date detailed notes] live under `changelog-details/` (named `YYYY-MM-DD - title`).
 
